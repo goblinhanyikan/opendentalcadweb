@@ -52,7 +52,7 @@ Herkese açık ilk sürüm. Tarayıcıda, çene taramalarından kron, köprü, s
 
 **Bilinen sınırlar**
 
-- Linux'ta Chrome ile denendi. Firefox ve Safari denenmedi
+- Linux'ta Chrome ve Firefox ile denendi. Safari denenmedi
 - Bitmiş protez, implant üstü kron, şeffaf plak, inley ve veneer yok
 - İlk basılan ya da frezelenen parçayı modelde deneyin
 
